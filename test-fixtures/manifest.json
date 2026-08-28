@@ -1,0 +1,109 @@
+{
+  "generated": {
+    "raster/01-alpha-gradient.png": {
+      "size": [
+        640,
+        400
+      ],
+      "alpha": true
+    },
+    "raster/02-quality-85.jpg": {
+      "size": [
+        640,
+        400
+      ],
+      "lossy": true
+    },
+    "raster/03-alpha.webp": {
+      "size": [
+        640,
+        400
+      ],
+      "alpha": true
+    },
+    "raster/04-color.avif": {
+      "size": [
+        640,
+        400
+      ],
+      "lossy": true
+    },
+    "raster/05-uncompressed.bmp": {
+      "size": [
+        640,
+        400
+      ]
+    },
+    "raster/06-cmyk.jpg": {
+      "size": [
+        640,
+        400
+      ],
+      "colorMode": "CMYK"
+    },
+    "raster/07-animated.gif": {
+      "size": [
+        320,
+        200
+      ],
+      "frames": 12
+    },
+    "vector/01-vector-gradient.svg": {
+      "size": [
+        640,
+        400
+      ],
+      "vector": true
+    },
+    "vector/02-postscript.ps": {
+      "size": [
+        640,
+        400
+      ],
+      "postscript": true
+    },
+    "vector/03-encapsulated.eps": {
+      "size": [
+        640,
+        400
+      ],
+      "postscript": true
+    },
+    "edge-cases/01-tiny-alpha.png": {
+      "size": [
+        1,
+        1
+      ],
+      "alpha": true
+    },
+    "edge-cases/02-large-2048x1280.jpg": {
+      "size": [
+        2048,
+        1280
+      ]
+    },
+    "edge-cases/03-corrupt-image.png": {
+      "expected": "reject"
+    },
+    "edge-cases/04-empty.png": {
+      "expected": "reject"
+    }
+  },
+  "thirdParty": {
+    "photoshop/01-two-layers.psd": {
+      "source": "psd-tools/2layers.psd"
+    },
+    "photoshop/02-text-layer.psd": {
+      "source": "psd-tools/text.psd"
+    },
+    "photoshop/03-layer-mask.psd": {
+      "source": "psd-tools/mask.psd"
+    },
+    "photoshop/04-transparent-background.psd": {
+      "source": "psd-tools/transparentbg.psd"
+    },
+    "photoshop/05-two-layers-large.psb": {
+      "source": "psd-tools/2layers.psb"
+    }
+  }
+}

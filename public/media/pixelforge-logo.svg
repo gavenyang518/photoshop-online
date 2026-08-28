@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title description">
+  <title id="title">PixelForge</title>
+  <desc id="description">Layered blue tiles with an amber spark</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2b6fd6"/>
+      <stop offset="1" stop-color="#123f8f"/>
+    </linearGradient>
+    <linearGradient id="layer" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7db4ff"/>
+      <stop offset="1" stop-color="#3d8bf0"/>
+    </linearGradient>
+    <linearGradient id="spark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffd76e"/>
+      <stop offset="1" stop-color="#ff9d3c"/>
+    </linearGradient>
+  </defs>
+  <rect x="16" y="16" width="480" height="480" rx="96" fill="url(#background)"/>
+  <rect x="128" y="236" width="256" height="150" rx="18" fill="url(#layer)"/>
+  <rect x="104" y="188" width="256" height="150" rx="18" fill="#9cc6ff" opacity=".85"/>
+  <rect x="80" y="140" width="256" height="150" rx="18" fill="#d7e9ff" opacity=".95"/>
+  <path d="m352 116 48-32-12 58 58-12-42 46 48 28-58 8 10 58-46-38-36 44 8-60-58-8 50-30z" fill="url(#spark)"/>
+</svg>

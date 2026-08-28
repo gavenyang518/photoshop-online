@@ -26,11 +26,13 @@ browser; the application has no image-upload backend.
 ## Getting started
 
 ```bash
-npm install
-npm run dev        # http://localhost:3000
-npm run check      # lint + typecheck + production build
-npm run start      # serve the production build
+pnpm install
+pnpm dev        # http://localhost:3000
+pnpm check      # lint + typecheck + static production build
 ```
+
+The production build is a static export in `out/`. For Cloudflare Pages use
+`pnpm build` as the build command and `out` as the output directory.
 
 > Requires Node >= 24 (works on 23 with `engine-strict=false`).
 

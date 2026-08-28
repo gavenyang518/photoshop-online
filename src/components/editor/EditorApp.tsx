@@ -277,7 +277,7 @@ export function EditorApp() {
   );
 
   const defaultText = useCallback(
-    (): TextData => ({ text: "Your text", font: "Arial, Helvetica, sans-serif", size: Math.max(16, Math.round((docRef.current?.h ?? 800) / 12)), color, bold: false, italic: false }),
+    (documentHeight: number): TextData => ({ text: "Your text", font: "Arial, Helvetica, sans-serif", size: Math.max(16, Math.round(documentHeight / 12)), color, bold: false, italic: false }),
     [color],
   );
 
@@ -848,7 +848,7 @@ export function EditorApp() {
         <ExportJpgDialog onClose={() => setDialog(null)} onExport={(q) => { setDialog(null); void exportImage("jpeg", q); }} />
       )}
       {dialog?.type === "text" && (
-        <TextDialog initial={dialog.layerId ? d0?.layers.find((l) => l.id === dialog.layerId)?.text ?? defaultText() : defaultText()} onClose={() => setDialog(null)} onOk={(data) => applyText(data, dialog.x, dialog.y, dialog.layerId)} />
+        <TextDialog initial={dialog.layerId ? d0?.layers.find((l) => l.id === dialog.layerId)?.text ?? defaultText(d0?.h ?? 800) : defaultText(d0?.h ?? 800)} onClose={() => setDialog(null)} onOk={(data) => applyText(data, dialog.x, dialog.y, dialog.layerId)} />
       )}
       {dialog?.type === "filter" && d0 && (
         <FilterDialog

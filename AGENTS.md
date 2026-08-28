@@ -20,27 +20,27 @@ A pure-client photo editor (layers, brushes, filters, text, crop, export) with a
 - **No backend:** everything runs in the browser on the Canvas API
 
 ## Commands
-- `npm run dev` — Start dev server
-- `npm run build` — Production build
-- `npm run lint` — ESLint check
-- `npm run typecheck` — TypeScript check
-- `npm run check` — lint + typecheck + build (the gate before declaring work done)
+- `pnpm dev` — Start dev server
+- `pnpm build` — Static production build in `out/`
+- `pnpm lint` — ESLint check
+- `pnpm typecheck` — TypeScript check
+- `pnpm check` — lint + typecheck + build (the gate before declaring work done)
 
 ## Code Style
 - TypeScript strict mode, no `any`
 - Named exports, PascalCase components, camelCase utils
 - Editor state flows through `docRef` (synchronous source of truth) mirrored into React state; never read refs during render — pass state-derived props instead
-- Landing/editor visual parity values (gradients, font sizes, pill CTA, pair layout) live in `globals.css` under `lp-` classes; keep them in sync with the QA expectations
+- Home/editor visual parity values live in `src/app/globals.css` under `ed-` classes; keep them in sync with the QA expectations
 
 ## Project Structure
 ```
 src/
   app/                 # route, layout, globals.css, icon.svg
-  components/site/     # SiteApp (state machine), Landing, Logo, Mocks
+  components/site/     # SiteApp root entry and lazy editor loading
   components/editor/   # EditorApp, Stage, MenuBar, Toolbox, OptionsBar, Panels, Dialogs
   lib/editor/          # types, doc model, ops, render, imageio
 ```
 
 ## Notes
-- `next.config.ts` uses `output: "standalone"`; prefer `npm run dev` or `next start` for local preview.
-- QA scripts used during development wrote screenshots and DOM assertions against `http://localhost:<port>`; re-run `npm run check` after structural changes.
+- `next.config.ts` uses `output: "export"`; Cloudflare Pages serves the generated `out/` directory.
+- QA scripts use local dev servers and DOM assertions; re-run `pnpm check` after structural changes.
